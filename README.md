@@ -1,4 +1,4 @@
-# automatic-surveillance-robotic-arm
+
 # 🤖 Automatic Surveillance and Arm Control Robot
 
 ## 📌 Project Overview
@@ -62,14 +62,6 @@ The robotic arm consists of five joints:
 
 The system is designed for operator-controlled movement through a wireless dashboard.
 
-## 📸 Project Images
-
-Add your actual hardware photographs and diagrams in the `Images` folder.
-
-Example:
-
-![Hardware Model](Images/hardware_model.jpg)
-
 ## 📊 Current Project Status
 
 - System architecture and block diagram – Completed
@@ -114,8 +106,4 @@ SRM University-AP
 
 Refer to the `Report` folder for the complete project documentation.
 
----
 
-⭐ If you find this project interesting, consider giving this repository a star!
-
-**Project Domain:** Internet of Things (IoT), Robotics and Embedded Systems.
